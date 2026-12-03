@@ -12,6 +12,10 @@
 [![mypy](https://img.shields.io/badge/mypy-strict-2A6DB2)](https://mypy.readthedocs.io/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+<img src="demo/assets/01-hero-scene.jpg" alt="Kairos Assistant — 田园四时场景中的助手入口" width="860">
+
+<p align="center"><sub>助手住在场景一角的小屋里——不占屏幕中心，被唤起时才进入注意的边缘。</sub></p>
+
 </div>
 
 ---
@@ -172,6 +176,21 @@ sequenceDiagram
 - 口头确认只对上一条草稿有效；长按场景可看时间气泡
 
 > 演示数据均为夹具，未连接真实模型 / 数据库；确认按钮不产生真实写入。机制与真实实现的对应关系见 [`ARCHITECTURE.md`](ARCHITECTURE.md)。
+
+<table>
+<tr>
+<td width="50%"><img src="demo/assets/03-draft-basis.jpg" alt="安排草稿：依据逐字摘自原话"><br><sub><b>依据逐字</b> — 草稿卡上的「依据」是用户原话的连续片段，一个字都不是模型编的。</sub></td>
+<td width="50%"><img src="demo/assets/04-conflict-review.jpg" alt="冲突复核层：先不存，或仍然保存"><br><sub><b>冲突复核</b> — 点确认时弹出红环复核层：撞上了哪一条摆出来，先不存 / 仍然保存，由你选。</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="demo/assets/05-ask-missing.jpg" alt="缺参数只问一句"><br><sub><b>不猜</b> — 「提醒我开会」缺开始时间：只问这一句，不填默认时间，不写草稿。</sub></td>
+<td width="50%"><img src="demo/assets/06-import-image.jpg" alt="图片导入：逐条勾选"><br><sub><b>图片导入</b> — 课表截图整理成逐条勾选的清单，看不清的那条标注「不会保存」。</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="demo/assets/07-scope-series.jpg" alt="范围核对：整组改动"><br><sub><b>范围核对</b> — 说了「以后每周」才扩大到整个系列，且保存前先核一遍：原来每周三 → 改成每周五。</sub></td>
+<td width="50%"><img src="demo/assets/08-veto.jpg" alt="否定拦截"><br><sub><b>否定优先</b> — 「别给我安排…」不产生草稿，也不覆盖已有草稿；原来的事一个字没动。</sub></td>
+</tr>
+</table>
 
 ---
 
