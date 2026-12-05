@@ -6,6 +6,8 @@
 
 你说一句话，它整理成一份可核对的草稿；它不猜时间、不编依据、不替你选冲突，也不会在你点确认之前写进日程。
 
+[![Live Demo](https://img.shields.io/badge/▶_在线体验-Kairos_Assistant-4A6B4A?style=for-the-badge&labelColor=2E3B2E)](https://jhlking.github.io/kairos-assistant/demo/kairos-assistant-demo.html)
+
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
@@ -165,7 +167,7 @@ sequenceDiagram
 
 ## 交互演示：离线可跑的机制复刻
 
-[`demo/kairos-assistant-demo.html`](demo/kairos-assistant-demo.html) 是一个**单文件、零依赖、离线可开**的交互演示（双击即开，或 `python -m http.server` 后访问）。它用 fixture 数据复刻了助手的全部核心机制，前端不含任何技术说明文字：
+[`demo/kairos-assistant-demo.html`](demo/kairos-assistant-demo.html) 是一个**单文件、零依赖、离线可开**的交互演示（双击即开，或 `python -m http.server` 后访问）。**也可以直接在浏览器里打开[在线版](https://jhlking.github.io/kairos-assistant/demo/kairos-assistant-demo.html)**——两者是同一个文件。它用 fixture 数据复刻了助手的全部核心机制，前端不含任何技术说明文字：
 
 - 完整新建 → 草稿卡展示**逐字摘自你原话的依据**，冲突只读展示
 - 「提醒我开会」→ 缺时刻：只问一句，确认按钮置灰，绝不猜
